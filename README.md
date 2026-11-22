@@ -7,7 +7,7 @@ The active line of this organization is the **two-pillar protocol**:
 - **RTTP** (Resonant Time Transfer Protocol) — `rttp://` — [rttp.com](https://rttp.com) — IANA Provisional CRI Scheme Number 27
 - **IQA** (Identity Quality Assurance) — `iqa://` — [iqa.org](https://iqa.org) — IANA Provisional CRI Scheme Number 28
 
-The combined specification is [`draft-li-rttp-iqa-addressing-02`](https://datatracker.ietf.org/doc/draft-li-rttp-iqa-addressing/) (40 pp., 2026-11-01), an independent submission under ISE review. It is not an IETF standard.
+The combined specification is [`draft-li-rttp-iqa-addressing-03`](https://datatracker.ietf.org/doc/draft-li-rttp-iqa-addressing/) (44 pp., 2026-11-21), an independent submission under ISE review. It is not an IETF standard.
 
 One sentence carries the division of labor:
 
