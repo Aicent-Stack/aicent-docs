@@ -42,6 +42,8 @@ The two pillars are the horizontal base; the other sites and pillar lines are ve
 
 Five public Organ Authorization credentials are listed in the [AZULI material directory](https://azuli.com/materials/index.json): `robot-2026-12-22-01` (`robot/*`), `rpki-2026-12-22-01` (`rpki/*`), `meter-2026-12-21-01` (`meter/*`), `cmtn-2026-12-22-01` (`cmtn/*`) and `tanzuji-org-2026-12-22-01` (`tanzuji-org/*`). The station holds public bytes only: no private key, no signing, no grading, no callback. Each scene's own verifier remains canonical; the four-step offline verification is specified in [draft-li-rttp-iqa-addressing-04](https://datatracker.ietf.org/doc/html/draft-li-rttp-iqa-addressing-04) (§8.2.1, §8.2.2 and §6.5), an Independent Submission under ISE review, not an IETF standard. No entry above asserts standardization, adoption, or joint ownership, and no trademark mark is carried here.
 
+Technical field note: [Offline-verifiable route-origin authorization state — the `rpki/*` scoped seal](field-notes/rpki-scoped-state-record.md) describes the evidence gap, the four-step offline chain, the public credential, and the demonstration boundary.
+
 ## House rules
 
 - Pointers only. The articles live on the blog; this repository holds no copies.
